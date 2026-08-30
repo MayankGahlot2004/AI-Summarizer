@@ -13,7 +13,7 @@ const getClient = () => {
 
 const getGeminiSummaryFromPDF = async (pdfBuffer) => {
   const client = getClient();
-  const model = client.getGenerativeModel({ model: "gemini-2.0-flash" });
+  const model = client.getGenerativeModel({ model: "gemini-3.6-flash" });
 
   const result = await model.generateContent([
     {
